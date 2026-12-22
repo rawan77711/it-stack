@@ -1053,7 +1053,6 @@ Object.assign(AR, {
   });
 
   Object.assign(AR, {
-    "Serial Killers Team": "فريق Serial Killers",
     "Serial Killers Team at the last competition": "فريق Serial Killers في المسابقة الأخيرة"
   });
 
