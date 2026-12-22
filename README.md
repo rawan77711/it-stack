@@ -10,7 +10,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
  
-📰 News &nbsp;•&nbsp; 🗓️ Exam schedules &nbsp;•&nbsp; ✍️ Student articles &nbsp;•&nbsp; 🏆 Achievements
+📰 News &nbsp;•&nbsp; 🗓️ Events &nbsp;•&nbsp; ✍️ Student articles &nbsp;•&nbsp; 🏆 Achievements
  
 **Available in English and Arabic 🌍**
  
@@ -34,7 +34,6 @@
 |:---:|---|---|
 | 🏠 | **Home** | A big slider (faculty video + latest news, changes every 10 seconds), about us, the dean's message, vision and departments |
 | 📰 | **Latest News** | A news list with a search box, and a page for every news item |
-| 🗓️ | **Exam schedules** | Mid-term and final: full table, day-by-day view, and course search |
 | 💡 | **Tech Corner** | Student articles and a "Write Your Stack" form with a live word counter |
 | 🏆 | **Events and Achievements** | Student families, competitions, trips and programmes |
 | 📬 | **Get in Touch** | Frequently asked questions and a contact form |
