@@ -66,6 +66,11 @@
   function translate(s) {
     var t = s.replace(/\s+/g, ' ').trim();
     var out = AR.hasOwnProperty(t) ? AR[t] : null;
+    // if not found, try again ignoring capital / small letters
+    if (out === null) {
+      var low = t.toLowerCase();
+      for (var key in AR) { if (key.toLowerCase() === low) { out = AR[key]; break; } }
+    }
     RULES.forEach(function (r) { if (r[0].test(t)) out = t.replace(r[0], r[1]); });
     return out === null ? s : s.match(/^\s*/)[0] + out + s.match(/\s*$/)[0];
   }
@@ -1053,6 +1058,7 @@ Object.assign(AR, {
   });
 
   Object.assign(AR, {
+    "Serial Killers Team": "فريق Serial Killers",
     "Serial Killers Team at the last competition": "فريق Serial Killers في المسابقة الأخيرة"
   });
 
