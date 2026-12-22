@@ -1052,5 +1052,10 @@ Object.assign(AR, {
     "The Final exam schedule for the Faculty of Information Technology is out. Exams run from 2 to 18 January 2027.": "صدر جدول الامتحانات النهائية لكلية تكنولوجيا المعلومات. الامتحانات من 2 إلى 18 يناير 2027."
   });
 
+  Object.assign(AR, {
+    "Serial Killers Team": "فريق Serial Killers",
+    "Serial Killers Team at the last competition": "فريق Serial Killers في المسابقة الأخيرة"
+  });
+
   apply();
 })();
